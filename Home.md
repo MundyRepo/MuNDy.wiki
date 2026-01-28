@@ -1,6 +1,6 @@
 # Out of many, one
 
-![e pluribus unum](https://github.com/palmerb4/MuNDy/blob/release/doc/mundy_trilinos_wheel.png)
+![e pluribus unum](https://github.com/MundyRepo/MuNDy/blob/main/doc/mundy_trilinos_wheel.png)
 
 
 # What is MuNDy?
